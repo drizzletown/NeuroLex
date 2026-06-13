@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'cn.neurolex.app'
+    compileSdk 35
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        applicationId 'cn.neurolex.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 34
+        versionName '2.14-training-order-cleanup'
+    }
+}

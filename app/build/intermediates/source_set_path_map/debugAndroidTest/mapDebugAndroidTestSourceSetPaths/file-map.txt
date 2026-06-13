@@ -1,0 +1,4 @@
+cn.neurolex.app.test.app-androidTest-0 C:\sources\EnglishWordsAssist\NeuroLexNativeJava\app\build\generated\res\resValues\androidTest\debug
+cn.neurolex.app.test.app-mergeDebugAndroidTestResources-1 C:\sources\EnglishWordsAssist\NeuroLexNativeJava\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+cn.neurolex.app.test.app-mergeDebugAndroidTestResources-2 C:\sources\EnglishWordsAssist\NeuroLexNativeJava\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+cn.neurolex.app.test.app-debugAndroidTest-3 C:\sources\EnglishWordsAssist\NeuroLexNativeJava\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
